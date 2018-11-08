@@ -35,12 +35,12 @@ An email is compared to cattle and the analogy is used throughout. Sometimes, st
   Output: 200/err_string
 
 Mapping of user action to REST calls:
-Selects excel to fetch email info:                       1
-Maps columns in excel to donor name, child...:           2,3
-Selects pdf dir for attachment and specify the template: 3
-Set email template: i.e. to, cc, sub, body etc.:         4
-Get report:                                              5
-Sets server details:                                     6
-Send test mail:                                          4.1
-Send actual mail:                                        4.2
-View list of remaining emails:                           5
+* Selects excel to fetch email info:                       1
+* Maps columns in excel to donor name, child...:           2,3
+* Selects pdf dir for attachment and specify the template: 3
+* Set email template: i.e. to, cc, sub, body etc.:         4
+* Get report:                                              5
+* Sets server details:                                     6
+* Send test mail:                                          4.1
+* Send actual mail:                                        4.2
+* View list of remaining emails:                           5
